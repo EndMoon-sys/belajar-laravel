@@ -1,8 +1,7 @@
 <?php
 
-use Illuminate\Support\Facades\Route;
-
 use App\Http\Controllers\CatatanController;
+use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return view('welcome');
@@ -22,4 +21,6 @@ Route::get('/kontak', function () {
 
 Route::get('/catatan', [CatatanController::class, 'index']);
 Route::post('/catatan', [CatatanController::class, 'store']);
+Route::get('/catatan/{catatan}/edit', [CatatanController::class, 'edit']);
+Route::put('/catatan/{catatan}', [CatatanController::class, 'update']);
 Route::delete('/catatan/{catatan}', [CatatanController::class, 'destroy']);
