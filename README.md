@@ -1,28 +1,28 @@
 # belajar-laravel
 
-Repository latihan pribadi untuk belajar dasar **Laravel 13**, **PHP**, **SQL (SQLite)**, dan **Git** lewat project web sederhana.
+A personal practice repository for learning **Laravel 13**, **PHP**, **SQL (SQLite)**, and **Git** through a small web app.
 
-## Fitur
+## Features
 
-- **`/profile`** — Halaman profil sederhana menggunakan Blade.
-- **`/kontak`** — Halaman kontak dalam bentuk tabel.
-- **`/catatan`** — Mini aplikasi catatan belajar dengan fitur tambah, lihat, edit, dan hapus (CRUD) yang terhubung ke database SQLite.
-- **`/halo`** — Halaman percobaan awal routing & view.
+- **`/profile`** — Simple profile page rendered with Blade.
+- **`/kontak`** — Contact information table.
+- **`/catatan`** — Mini study notes app with full CRUD (create, read, update, delete) backed by SQLite.
+- **`/halo`** — Initial routing and Blade test page.
 
-## Teknologi
+## Stack
 
 - Laravel 13 (PHP 8.3+)
-- Blade & CSS sederhana
+- Blade & lightweight CSS
 - SQLite
 - Git & GitHub
 
-## Yang Dipelajari di Sini
+## What I Practiced
 
-- Alur dasar MVC (Route, Controller, Model, View)
-- Migration dan Eloquent ORM untuk operasi SQL (`SELECT`, `INSERT`, `UPDATE`, `DELETE`)
-- Keamanan dasar web di Laravel (escape output `{{ }}` untuk XSS, `@csrf` pada form, `$fillable` pada Model, dan prepared statements)
+- Basic MVC flow (Routes, Controllers, Models, Views)
+- Migrations and Eloquent ORM mapped to SQL (`SELECT`, `INSERT`, `UPDATE`, `DELETE`)
+- Built-in web security features in Laravel (Blade `{{ }}` escaping for XSS, `@csrf` tokens, `$fillable` mass assignment protection, and prepared statements)
 
-## Cara Menjalankan
+## Running Locally
 
 ```bash
 git clone https://github.com/EndMoon-sys/belajar-laravel.git
@@ -34,8 +34,8 @@ php artisan migrate
 php artisan serve
 ```
 
-Setelah server jalan, buka alamat lokal yang muncul di terminal (biasanya `http://127.0.0.1:8000/profile`) di browser.
+Once running, open the local URL shown in your terminal (typically `http://127.0.0.1:8000/profile`).
 
 ---
 
-Oleh [EndMoon-sys](https://github.com/EndMoon-sys)
+By [EndMoon-sys](https://github.com/EndMoon-sys)
